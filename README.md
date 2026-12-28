@@ -2,8 +2,7 @@
 <!-- ![](https://komarev.com/ghpvc/?username=muchengl) <br> -->
 
 I'm Hanzhong, nice to meet you at Github. </br>
-💼 Traffic Infra @ LinkedIn</br>
-🏫 Texas A&M University. Intern in LinkedIn, TikTok, Amazon, HiRain</br>
+💼 Traffic Infra @ LinkedIn | Intern in ByteDance, Amazon</br>
 💻 Recently focuse on Traffic Infra, LLM Agent. Interested in MLSys, Cloud Computing System, Serverless, Distributed system...</br>
 🌐 Find me on : [LinkedIn](https://www.linkedin.com/in/hzliu/) | [Website](https://hzliu.io)
 
